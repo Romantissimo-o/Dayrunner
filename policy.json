@@ -1,4 +1,4 @@
 {
-  "policy": "{\"schema\":\"romantissimo.policy/1\",\"issued\":\"2026-12-08T10:59:03.959Z\",\"apps\":{}}",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMllmQ3dQRUtETU1mMStZNG43N3R0bHcwaEh5VjI2VGZMOXhRSGQvVnErc3lqODlmTWlZOFg3dkV1cGk2ZWNjdWdHeHJNMmdGV3ppRFl6b3FybVVZR0R3V3JuODYrRmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI3NTQ2CWZpbGU6cG9saWN5LmlubmVyLmpzb24KdnZOKzRuR3pHVTNJTUUwT2lXSm1neGVyNUd4aFhTVHJwMFdOcmgwR1dGRFJucTVwR3hzNlVFdHVjOGRDNExteUN1OGxDeUg1UU1SWndNR1hhZk5hREE9PQo="
+  "policy": "{\"schema\":\"romantissimo.policy/1\",\"issued\":\"2026-12-23T03:12:43.807Z\",\"apps\":{\"giforge\":{\"min_version\":\"1.0.10\",\"message\":\"Giforge 1.0.9 이하 버전은 지원이 끝났습니다. 새 버전으로 업데이트한 뒤 계속 사용하십시오.\",\"url\":\"https://github.com/Romantissimo-o/Giforge/releases/latest\"}}}",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMllmQ3dQRUtETUY5T2VZVlNyRGx1cHJuSEtkQ05FSTBoSW5LQUk2cE5GQ0oyckFscHBpZ3J2eXZmSmxZU3RlWWhHTW9BbGpsMU4vb0t0NnVnazRGRmtmRjJxZytuNVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk1NTY1CWZpbGU6cG9saWN5LmlubmVyLmpzb24KWGdxbkRndm40WFdORkp5dHBaeFRHRm50ekNOSEI3d3J0QUV5Wlk3RlZmcEI3TkNaR1k0VC95b1U5a1k1WUUxazNkd3NGcWw1bzhFS0t0VTJuTko4RFE9PQo="
 }
